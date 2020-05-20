@@ -7,6 +7,8 @@ metaprokka [options] --outdir "annotation" --prefix "Sample1" scaffolds.fasta
 
 Options:
 ```
+Usage:
+  metaprokka [options] <contigs.fasta>
 General:
   --help             This help
   --version          Print version and exit
@@ -16,15 +18,10 @@ General:
 Setup:
   --dbdir [X]        Prokka database root folders (default '/qi/guts/prokka/db')
   --listdb           List all configured databases
-  --setupdb          Index all installed databases
-  --cleandb          Remove all database indices
-  --depends          List all software dependencies
 Outputs:
   --outdir [X]       Output folder [auto] (default '')
   --force            Force overwriting existing output folder (default OFF)
-  --prefix [X]       Filename output prefix and locus tag (unless specified) [auto] (default '')
-  --addgenes         Add 'gene' features for each 'CDS' feature (default OFF)
-  --addmrna          Add 'mRNA' features for each 'CDS' feature (default OFF)
+  --prefix [X]       Filename output prefix [auto] (default '')
   --locustag [X]     Locus tag prefix [auto] (default '')
   --increment [N]    Locus tag counter increment (default '1')
   --gffver [N]       GFF version (default '3')
@@ -44,7 +41,7 @@ Computation:
   --mincontiglen [N] Minimum contig size [NCBI needs 200] (default '1')
   --rfam             Enable searching for ncRNAs with Infernal+Rfam (SLOW!) (default '0')
   --norrna           Don't run rRNA search (default OFF)
-  --dotrna           Enable searching for tRNA search (default OFF)
+  --dotrna           Run tRNA search (default OFF)
   --rnammer          Prefer RNAmmer over Barrnap for rRNA prediction (default OFF)
-  --dotbl2asn        Enable tbl2asn (default OFF)
+  --dotbl2asn        Run tbl2asn (default OFF)
 ```
