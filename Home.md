@@ -1,8 +1,9 @@
 Welcome to the metaprokka wiki!
 
 ## Content
-* [Changes](Changes)
 * [Usage](Usage)
+* [Changes](Changes) - Version history and differences with Prokka
+
 
 ## What is Prokka
 [Prokka](https://github.com/tseemann/prokka) does not need any presentation; it's the most popular automatic annotation pipeline for prokaryotic genomes developed by Torsten Seemann. 
