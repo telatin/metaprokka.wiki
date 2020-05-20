@@ -2,6 +2,7 @@ Welcome to the metaprokka wiki!
 
 ## Content
 * [Usage](Usage)
+* [Output](Output)
 * [Changes](Changes) - Version history and differences with Prokka
 
 
