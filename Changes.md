@@ -8,4 +8,4 @@ MetaProkka version is just a progressive number appended to Prokka version.
 * **Release 0**
   * When in `--metagenome` mode will not run `tbl2asn` and will not use `-c` in prodigal
   * Changed log output, coloured for standard error
-  * Will delete the '.fna' file with the original contigs, and also the '.fsa' file if running in `--metagenome` mode.
+  * Will delete the '.fna' file with the original contigs and  the '.fsa' file if running in `--metagenome` mode.
