@@ -1,6 +1,6 @@
 # Output files
 
-## Output Files
+To save some disk space the original contigs (.fna) and the contigs with submission ready headers (.fsa) files are not saved in _metaprokka_.
 
 | Extension | Description |
 | --------- | ----------- |
